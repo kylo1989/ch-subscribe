@@ -1,3 +1,7 @@
+# 内容：自定义魔法网站与规则集
+# 更新：2026-12-10 09:00:00
+# 数量：128 条
+# 本次更新：删除 DOMAIN,8h8g.com
 payload:
   # --- 搜索与常用站点 (6) ---
   - DOMAIN-SUFFIX,bing.com
@@ -113,7 +117,6 @@ payload:
   - DOMAIN-SUFFIX,simular.ai
   - DOMAIN-SUFFIX,letsencrypt.org
   - DOMAIN-SUFFIX,lencr.org
-  - DOMAIN,8h8g.com
 
   # --- TorrentKitty 系列 (10) ---
   - DOMAIN-SUFFIX,torrentkitty.com
