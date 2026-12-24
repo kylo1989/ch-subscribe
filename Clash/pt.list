@@ -55,6 +55,8 @@ DOMAIN-SUFFIX,cdcd.uk
 DOMAIN-SUFFIX,fnos.net
 DOMAIN-SUFFIX,fnnas.com
 DOMAIN-SUFFIX,bestcf.cmliussss.hidns.vip
+DOMAIN-SUFFIX,argotunnel.com
+DOMAIN-SUFFIX,cfargotunnel.com
 
 # NCSI 强制直连
 DOMAIN-KEYWORD,msftconnecttest
